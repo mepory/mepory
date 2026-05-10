@@ -1,5 +1,5 @@
 # 💫 About Me:
-Estudante de Ciência da Computação e me apaixonando cada vez mais pela tecnologia <br><br>Estou aprendendo linguagens de programação como Java, power automate, netbeans, python e MySQL. <br><br>Gostaria de trabalhar com desenvolvimento backend, banco de dados e automações.
+Estudante de Ciência da Computação e me apaixonando cada vez mais pela tecnologia <br>Estou aprendendo linguagens de programação como Java, power automate, netbeans, python e MySQL. <br>Gostaria de trabalhar com desenvolvimento backend, banco de dados e automações.
 
 
 ## 🌐 Socials:
